@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "description": "Configurable weights for heuristic song recommendation scoring. Adjust without changing code.",
+  "weights": {
+    "user_affinity_weight": 0.30,
+    "audio_feature_match_weight": 0.25,
+    "trend_score_weight": 0.20,
+    "region_match_weight": 0.10,
+    "recency_weight": 0.10,
+    "novelty_penalty_weight": 0.05
+  },
+  "thresholds": {
+    "min_user_affinity": 0.0,
+    "min_audio_match": 0.0,
+    "min_trend_score": 0.0,
+    "max_track_age_days": 730,
+    "novelty_boost_threshold": 0.3
+  },
+  "audio_feature_mappings": {
+    "happy": {
+      "valence": [0.6, 1.0],
+      "energy": [0.5, 1.0],
+      "danceability": [0.5, 1.0],
+      "tempo": [100, 180]
+    },
+    "sad": {
+      "valence": [0.0, 0.4],
+      "energy": [0.0, 0.5],
+      "danceability": [0.0, 0.5],
+      "tempo": [60, 120]
+    },
+    "energetic": {
+      "valence": [0.5, 1.0],
+      "energy": [0.7, 1.0],
+      "danceability": [0.6, 1.0],
+      "tempo": [120, 200]
+    },
+    "calm": {
+      "valence": [0.3, 0.7],
+      "energy": [0.0, 0.4],
+      "danceability": [0.0, 0.4],
+      "tempo": [60, 100]
+    },
+    "romantic": {
+      "valence": [0.4, 0.7],
+      "energy": [0.2, 0.6],
+      "danceability": [0.3, 0.7],
+      "tempo": [70, 120]
+    },
+    "intense": {
+      "valence": [0.3, 0.8],
+      "energy": [0.8, 1.0],
+      "danceability": [0.5, 1.0],
+      "tempo": [130, 200]
+    },
+    "chill": {
+      "valence": [0.4, 0.8],
+      "energy": [0.2, 0.5],
+      "danceability": [0.3, 0.6],
+      "tempo": [80, 120]
+    }
+  },
+  "color_mood_mappings": {
+    "red": ["energetic", "intense", "passionate"],
+    "blue": ["calm", "sad", "peaceful"],
+    "yellow": ["happy", "energetic", "optimistic"],
+    "green": ["calm", "natural", "peaceful"],
+    "purple": ["romantic", "mysterious", "creative"],
+    "orange": ["energetic", "happy", "warm"],
+    "pink": ["romantic", "happy", "playful"],
+    "black": ["intense", "dramatic", "mysterious"],
+    "white": ["calm", "peaceful", "pure"],
+    "gray": ["neutral", "calm", "melancholic"]
+  }
+}

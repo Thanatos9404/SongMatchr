@@ -1,0 +1,21 @@
+import { Routes, Route } from 'react-router-dom'
+import Layout from './components/Layout'
+import HomePage from './pages/HomePage'
+import AuthCallback from './pages/AuthCallback'
+import SettingsPage from './pages/SettingsPage'
+import HistoryPage from './pages/HistoryPage'
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<HomePage />} />
+        <Route path="settings" element={<SettingsPage />} />
+        <Route path="history" element={<HistoryPage />} />
+        <Route path="auth/callback" element={<AuthCallback />} />
+      </Route>
+    </Routes>
+  )
+}
+
+export default App
